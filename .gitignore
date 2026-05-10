@@ -1,0 +1,11 @@
+# OAuth credentials — never commit
+client_secret.json
+data/
+_auth_url.txt
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
